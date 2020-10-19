@@ -10,7 +10,7 @@ If you spend a lot of your time online or touring through websites for a longer 
 
 **Security**
 
-The cache also can sometimes store your private pieces of information like mobile number and login credentials. Clearing of cache would  if in any case you are using a public computer or any other device which does not belong to you, the other person who is using the device after you would get easy access to your data can easily invade your private data. 
+The cache also can sometimes store your private pieces of information like mobile number and login credentials. Clearing of cache would protect your private data if in any case you are using a public computer or any other device which does not belong to you, the other person who is using the device after you would get easy access to your data can easily invade your private data. 
 When you are worried about your privacy, deleting the cache is a great option. It reduces privacy threats.
 
 **Browser Error**
